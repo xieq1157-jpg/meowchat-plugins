@@ -1,0 +1,2 @@
+# meowchat-plugins
+MeowChat Plugins
