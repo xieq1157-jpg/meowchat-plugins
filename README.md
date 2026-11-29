@@ -12,7 +12,7 @@
 | 二人世界 | 1.5.3 | [Raw](https://raw.githubusercontent.com/xieq1157-jpg/meowchat-plugins/main/dateworld.json) | [说明](docs/dateworld/README.md) |
 | 他的商城 | 1.7.2 | [Raw](https://raw.githubusercontent.com/xieq1157-jpg/meowchat-plugins/main/char-market.json) | [说明](docs/char-market/README.md) |
 | 商城 | 1.5.2 | [Raw](https://raw.githubusercontent.com/xieq1157-jpg/meowchat-plugins/main/user-market.json) | [说明](docs/user-market/README.md) |
-| X | 1.2.0 | [Raw](https://raw.githubusercontent.com/xieq1157-jpg/meowchat-plugins/main/xworld.json) | [说明](docs/xworld/README.md) |
+| X | 1.3.0 | [Raw](https://raw.githubusercontent.com/xieq1157-jpg/meowchat-plugins/main/xworld.json) | [说明](docs/xworld/README.md) |
 | 真实照片 | 1.2.0 | [Raw](https://raw.githubusercontent.com/xieq1157-jpg/meowchat-plugins/main/realphoto.json) | [说明](docs/realphoto/README.md) |
 
 ## 更新规范
